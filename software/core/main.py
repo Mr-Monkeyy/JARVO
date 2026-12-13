@@ -7,14 +7,14 @@ def start_jarvo():
     print("system initialised")
     print("jarvo is online")
 
-while True:
-    user_input = input("\nYou: ")
+    while True:
+        user_input = input("\nYou: ")
 
-    if user_input.lower == "exit":
-        print("jarvo: shutting off")
-        break
+        if user_input.lower() == "exit":
+            print("jarvo: shutting off")
+            break
     
-    print(f"JARVO: Mate im pretty sure you said: {user_input}?")
+        print(f"JARVO: Mate im pretty sure you said: {user_input}?")
 
 if __name__ == "__main__":
     start_jarvo()

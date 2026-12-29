@@ -16,7 +16,7 @@ It’s a talking animated holographic AI assistant, that floats inside a custom 
 To control it, I designed a custom 2-layer mechanical macropad PCB (9 keys + a volume knob), and wired in a RGB LED strip that changes color depending on what mode JARVO is in.
 
 ### What It'll Do Once Built
-- **Voice commands & modes:** Switch between *Study Mode*, *Engineering Mode*, *Business*, *Gaming*, etc*,or hit it with *"wake up, daddy's home"* to wake my setup up.
+- **Voice commands & modes:** Switch between Study Mode, Engineering Mode, Business, Gaming, etc,or say it with *"wake up, daddy's home"* to wake my setup up.
 - **Walk-up face scan:** I walk up to my desk and the Kinect sees it's me, scans my face and lets me in.
 - **Hand gesture control:** Wave or swipe in the air in front of the desk to interact with and control the hologram. For example, I can display 3d cad files of projects im making.
 - **Tactile desk controls:** linear keys and a volume knob right in front of the hologram for muting the mic, toggling the kinect vision, cycling hologram views, and switching monitor lighting.

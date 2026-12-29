@@ -3,7 +3,7 @@ title: "JARVO"
 github: "https://github.com/Mr-Monkeyy/JARVO"
 description: "JARVO is my custom hologram macropad inspired by JARVIS from Iron Man. The idea started when I found my old Xbox 360 Kinect, and wanted to build a real physical control hub around it instead of just another AI app.\n\nThe hardware is an all-in-one, 3D-printed desk console combining a custom 9-key mechanical macropad, a rotary encoder knob, and a detachable Pepper's Ghost hologram display.\nIt will have a custom PCB to handle the keys, knob, and an external LED strip behind my monitor that changes colour based on JARVO's status. Built into the back of the case is a mini HDMI screen with a slide-on 3D-printed hood holding a 45-degree clear acrylic panel to project JARVO's floating avatar. Connected alongside the Kinect (via a 12V USB adapter) for gesture and object vision, it ties custom electronics, 3D printing, and software into one desk setup."
 created_at: "2026-12-09"
-total_time: "24h"
+total_time: "26h"
 ---
 
 # December 9, 2026: Set up JARVO's development environment + Started ai setup
@@ -168,6 +168,7 @@ However, I did learn a lot of stuff:
 # December 27, 2026 (entry 2): 3D CAD designed, and grab cad imports... (Dec 24-26)
 <!-- fabricate:entry 7998 -->
 
+_sorry for the super long journal, i did this stuff over multiple days and i forgot to journal/fell asleep..._
 Spent a really **REALLY **long time modeling the case today and watched a **ton** (LOTS!) of YouTube tutorials to get through it. Even though I've done 3D modeling in school before, this project was pretty difficult.
 - Ditching FreeCAD: Tried using FreeCAD first since I already had it installed. FreeCAD is a free, open-source 3D CAD program, which sounds great, but turns out it was super annoying to use and felt really outdated. I gave up after about 10 minutes before ever making a full model. Researched+Compared Fusion 360 vs Onshape and went with Onshape, because it runs in the browser and let me get started way faster.
 - Was bit stuck on how I should design the parts, I locked in and developed a 3-piece modular design (Macropad Tray + Bezel, Display Dock, and Hologram Hood). 
@@ -181,3 +182,18 @@ Spent a really **REALLY **long time modeling the case today and watched a **ton*
 ![](https://fabricate.hackclub-assets.com/db13b322b0574cc6ebffef186a3fc46837d5d2a35629bf5d357f9feb0a364587/image-png/Screenshot%202026-12-27%20105011.png)
 
 **Total time spent: 9h**
+
+# December 29, 2026: Rebuilt onshape assembly +basic firmware
+<!-- fabricate:entry 8373 -->
+
+• I Rebuilt the onshape assembly. I realised i should probabley redo the assembly, because everything was misaligned, and some cad files were just weird and broken. I Put the full 3D model back together properly with the circuit board, switches, keycaps, microcontroller, and rotary knob in place.
+• I Rexported the cad .step and .stl files.
+- I wrote the basic firmware script for design review. (luckily i remembered to limit led brightness 5< or it would fry my microcontroller😅.)
+**Attached is finished cad and code**
+
+![](https://fabricate.hackclub-assets.com/d941933f33416f1e27b214b2f40926266f2390cf5ad26d6044c9c9e480d859a7/image-png/Screenshot%202026-12-29%20125633.png)
+![](https://fabricate.hackclub-assets.com/9114404e22f16f2cc51c7732ec2ab8b3aaa9bf97cd97ed67194fd4fda0899a5e/image-png/Screenshot%202026-12-29%20125708.png)
+![](https://fabricate.hackclub-assets.com/547dfb37daf89b9e4a7e14d03a42ad8a1e4f0a95dacf76bbacdab4e9f5e1c40c/image-png/Screenshot%202026-12-29%20125735.png)
+![](https://fabricate.hackclub-assets.com/9975727d595c72f9020e4f7a46eb2daafe0f50b4b8c049d7da494fa6ea3db823/image-png/Screenshot%202026-12-29%20125749.png)
+
+**Total time spent: 2h**

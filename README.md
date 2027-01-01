@@ -9,7 +9,7 @@ Built for Hack Club Fabricate (Tier 3: Design Review). This repository contains 
 
 ## What is JARVO, and Why I Made It?
 
-JARVO is pretty much my own desk-sized version, inspired by the GOAT tony stark's iron man JARVIS—and yes, the name is just the Aussie shortened version of Jarvis.
+JARVO is pretty much my own desk-sized version, inspired by the GOAT tony stark's iron man JARVIS-and yes, the name is just the Aussie shortened version of Jarvis.
 
 It’s a talking animated holographic AI assistant, that floats inside a custom 3D-printed hood using the Pepper's Ghost illusion. If you haven't heard of it, it's an old stage trick: you lay a bright screen flat pointing straight up, place a sheet of special beam-splitter glass at a 45° angle over it, and the reflection makes whatever's on the screen look like it's floating right in mid-air. IF you take the hood off, and it just turns back into a normal 4.0" mini monitor.
 
@@ -46,8 +46,8 @@ If you've never seen one, it's basically like a **Nintendo Wii motion sensor, ex
 This was my first time designing a custom PCB and, i've made basic cad designs but never a 3D-printable enclosure, so I iterated through several engineering trade-offs to get a clean, reliable, and cost-optimized design:
 
 - **Display Pivot:** Earlier I planned to use a OLED screen, as OLED can reach absolute black colour. However I swapped the screen for a IPS HDMI display, as LCD screens usually(such as this one), can display much brighter than oleds, making the hologram effect more visible in a varying brightness desk environment.
-- **Optical Upgrade:** First I tested a 4-sided pyramid design for the hologram, and even made a very rough, crude prototype(attached), however it wasted ~70% of screen area. I then switched to a better hologram reflection design to a `100×100×1.1 mm` 50:50 optical beam splitter glass** at 45°. This improved iteration lets the hologram utuilise 100% of the screen, and whilst the beam spliiter glass is costs more than acrylic, it was the better choice as it makes thre hologram effect much more visible in daylight, and negates the double ghosting effect acrylic gives.
-- **PCB Engineering (`98 × 66 mm`, 2-Layer):** Wired a `3×3` matrix for the key switches, to use less ports on the microcontroller, and used  1N4148 diodes, which were anti-ghosting, (important for the macropad cotnrols) (`COL2ROW`) I Passed ERC  and DRC with (0 errors that effect functionaility), and resized Edge.Cuts from asymmetrical size,  to `98×66 mm` to match the `96x85 mm` screen width behind it.
+- **Optical Upgrade:** First I tested a 4-sided pyramid design for the hologram, and even made a very rough, crude prototype(attached), however it wasted ~70% of screen area. I then switched to a better hologram reflection design to a `100x100x1.1 mm` 50:50 optical beam splitter glass** at 45°. This improved iteration lets the hologram utuilise 100% of the screen, and whilst the beam spliiter glass is costs more than acrylic, it was the better choice as it makes thre hologram effect much more visible in daylight, and negates the double ghosting effect acrylic gives.
+- **PCB Engineering (`98 x 66 mm`, 2-Layer):** Wired a `3x3` matrix for the key switches, to use less ports on the microcontroller, and used  1N4148 diodes, which were anti-ghosting, (important for the macropad cotnrols) (`COL2ROW`) I Passed ERC  and DRC with (0 errors that effect functionaility), and resized Edge.Cuts from asymmetrical size,  to `98x66 mm` to match the `96x85 mm` screen width behind it.
 - **Modular Enclosure Iterations:** I first started designed the CAD in FreeCAD, as I already had it installed. However, the FreeCad software experience was mediocre, so I switched Onshape.
 - I decided the best way to design the enclosure, was to build a 3-piece modular build. I made sure to make the whole enclosure black, which matches with the projects aestheic, and makes sure the hologram effect is as storng as possible (on the hood)
 - **Pre-Production Fit Checks & Fixes:**
@@ -61,13 +61,13 @@ This was my first time designing a custom PCB and, i've made basic cad designs b
 
 ### 1. Front Controls, Custom 2-Layer PCB 
 - **Microcontroller:** Seeed Studio XIAO RP2040
-- **3×3 Key Matrix:** Gateron Linear Black Pro 3.* switches + transparent blue 1U XDA keycaps + 9× `1N4148`diodes.
+- **3x3 Key Matrix:** Gateron Linear Black Pro 3.* switches + transparent blue 1U XDA keycaps + 9x `1N4148`diodes.
 - **Rotary Encoder:** Bare 5-pin EC11 + plum knob cap.
 - **LED Backlight:** 1m WS2812B RGB LED strip on, capped at ~35% brightness.
 
 ### 2. Display & Detachable Hologram Hood (Independent of PCB)
-- **Display:** 4.0" 480×800 IPS LCD+ HDMI driver board
-- **Optics:** Single `100.0 × 100.0 × 1.1 mm` 50:50 optical beam splitter glass** at 45°. 
+- **Display:** 4.0" 480x800 IPS LCD+ HDMI driver board
+- **Optics:** Single `100.0 x 100.0 x 1.1 mm` 50:50 optical beam splitter glass** at 45°. 
 
 ### 3. External Sensor (Already Owned)
 - **Xbox 360 Kinect (Model 1414)** powered by a 12V 1.08A USB AC adapter
@@ -97,17 +97,17 @@ This was my first time designing a custom PCB and, i've made basic cad designs b
 | Part | Type | Qty | Price (USD, incl. ship) | Vendor | Link / Notes |
 | :--- | :--- | :---: | :---: | :--- | :--- |
 | Xbox 360 Kinect Sensor (Model 1414) | Part | 1 | $0.00 | Owned | Already own (~$20–30 USD used) |
-| Xbox 360 Kinect USB AC Power Adapter (AU Plug) | Part | 1 | $8.18 | AliExpress | [Product](https://www.aliexpress.com/item/1005006170291240.html) — AU Plug 12V 1.08A |
-| 4.0-inch IPS HDMI Display + Driver Board | Part | 1 | $30.46 | AliExpress | [Product](https://www.aliexpress.com/item/1005007524506331.html) — LCD Drive Board ($22.80 + $7.66 ship) |
-| Seeed Studio XIAO RP2040 | Part | 1 | $10.63 | AliExpress | [Product](https://www.aliexpress.com/item/1005008233414789.html) — 1pc ($4.47 + $6.16 ship) |
-| Transparent XDA Keycaps (10pcs 1U) | Part | 1 | $2.72 | AliExpress | [Product](https://www.aliexpress.com/item/1005009812193289.html) — 10pcs Blue Choice |
-| Gateron Linear Black Pro 3.0 Switches (10pcs) | Part | 1 | $5.56 | AliExpress | [Product](https://www.aliexpress.com/item/1005005550328893.html) — Black Pro 3.0 10pcs |
-| EC11 Rotary Encoder 15mm Plum Shaft (5pcs) | Part | 1 | $4.51 | AliExpress | [Product](https://www.aliexpress.com/item/1005008583446552.html) — 15mm Plum Handle |
-| Plum Shaft Rotary Knob Caps | Part | 1 | $2.11 | AliExpress | [Product](https://www.aliexpress.com/item/1005008583446552.html) — Black Plum Cap |
-| 1N4148 Switching Diodes (100pcs) | Part | 1 | $1.67 | AliExpress | [Product](https://www.aliexpress.com/item/1005007131309837.html) — DO-35 through-hole |
-| WS2812B Addressable RGB LED Strip (1m 30 LEDs) | Part | 1 | $2.75 | AliExpress | [Product](https://www.aliexpress.com/item/1005007587121741.html) — 30 LEDs/m DC 5V |
-| 50:50 Optical Beam Splitter Glass (100×100×1.1mm) | Part | 1 | $25.01 | AliExpress | [Product](https://www.aliexpress.com/item/1005012446801969.html) — 45° visible-light |
-| Custom 2-Layer PCB Fabrication (5pcs) | Part | 1 | $5.30 | JLCPCB | [JLCPCB](https://jlcpcb.com) — 98×66mm Black FR-4 ($2.00 + $3.30 ship) |
+| Xbox 360 Kinect USB AC Power Adapter (AU Plug) | Part | 1 | $8.18 | AliExpress | [Product](https://www.aliexpress.com/item/1005006170291240.html) - AU Plug 12V 1.08A |
+| 4.0-inch IPS HDMI Display + Driver Board | Part | 1 | $30.46 | AliExpress | [Product](https://www.aliexpress.com/item/1005007524506331.html) - LCD Drive Board ($22.80 + $7.66 ship) |
+| Seeed Studio XIAO RP2040 | Part | 1 | $10.63 | AliExpress | [Product](https://www.aliexpress.com/item/1005008233414789.html) - 1pc ($4.47 + $6.16 ship) |
+| Transparent XDA Keycaps (10pcs 1U) | Part | 1 | $2.72 | AliExpress | [Product](https://www.aliexpress.com/item/1005009812193289.html) - 10pcs Blue Choice |
+| Gateron Linear Black Pro 3.0 Switches (10pcs) | Part | 1 | $5.56 | AliExpress | [Product](https://www.aliexpress.com/item/1005005550328893.html)  Black Pro 3.0 10pcs |
+| EC11 Rotary Encoder 15mm Plum Shaft (5pcs) | Part | 1 | $4.51 | AliExpress | [Product](https://www.aliexpress.com/item/1005008583446552.html)  15mm Plum Handle |
+| Plum Shaft Rotary Knob Caps | Part | 1 | $2.11 | AliExpress | [Product](https://www.aliexpress.com/item/1005008583446552.html) - Black Plum Cap |
+| 1N4148 Switching Diodes (100pcs) | Part | 1 | $1.67 | AliExpress | [Product](https://www.aliexpress.com/item/1005007131309837.html) - DO-35 through-hole |
+| WS2812B Addressable RGB LED Strip (1m 30 LEDs) | Part | 1 | $2.75 | AliExpress | [Product](https://www.aliexpress.com/item/1005007587121741.html) - 30 LEDs/m DC 5V |
+| 50:50 Optical Beam Splitter Glass (100x100x1.1mm) | Part | 1 | $25.01 | AliExpress | [Product](https://www.aliexpress.com/item/1005012446801969.html) - 45° visible-light |
+| Custom 2-Layer PCB Fabrication (5pcs) | Part | 1 | $5.30 | JLCPCB | [JLCPCB](https://jlcpcb.com) - 98x66mm Black FR-4 ($2.00 + $3.30 ship) |
 | 3D-Printed Enclosure (4 Matte-Black PLA Parts) | Part | 1 | $0.00 | Printing Legion | Requesting via Hack Club Printing Legion |
 | Australian GST (10%) | Tax | 1 | $9.89 | AliExpress / JLCPCB | 10% AU GST on $98.90 USD |
 | **Total including shipping** | | | **$108.79** | |  |

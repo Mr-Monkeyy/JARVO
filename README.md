@@ -96,18 +96,18 @@ This was my first time designing a custom PCB and, i've made basic cad designs b
 
 | Part | Type | Qty | Price (USD, incl. ship) | Vendor | Link / Notes |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| Xbox 360 Kinect Sensor (Model 1414) | Part | 1 | $0.00 | Owned | Already own (~$20–30 USD used) |
-| Xbox 360 Kinect USB AC Power Adapter (AU Plug) | Part | 1 | $8.18 | AliExpress | [Product](https://www.aliexpress.com/item/1005006170291240.html) - AU Plug 12V 1.08A |
-| 4.0-inch IPS HDMI Display + Driver Board | Part | 1 | $30.46 | AliExpress | [Product](https://www.aliexpress.com/item/1005007524506331.html) - LCD Drive Board ($22.80 + $7.66 ship) |
-| Seeed Studio XIAO RP2040 | Part | 1 | $10.63 | AliExpress | [Product](https://www.aliexpress.com/item/1005008233414789.html) - 1pc ($4.47 + $6.16 ship) |
-| Transparent XDA Keycaps (10pcs 1U) | Part | 1 | $2.72 | AliExpress | [Product](https://www.aliexpress.com/item/1005009812193289.html) - 10pcs Blue Choice |
-| Gateron Linear Black Pro 3.0 Switches (10pcs) | Part | 1 | $5.56 | AliExpress | [Product](https://www.aliexpress.com/item/1005005550328893.html)  Black Pro 3.0 10pcs |
-| EC11 Rotary Encoder 15mm Plum Shaft (5pcs) | Part | 1 | $4.51 | AliExpress | [Product](https://www.aliexpress.com/item/1005008583446552.html)  15mm Plum Handle |
-| Plum Shaft Rotary Knob Caps | Part | 1 | $2.11 | AliExpress | [Product](https://www.aliexpress.com/item/1005008583446552.html) - Black Plum Cap |
-| 1N4148 Switching Diodes (100pcs) | Part | 1 | $1.67 | AliExpress | [Product](https://www.aliexpress.com/item/1005007131309837.html) - DO-35 through-hole |
-| WS2812B Addressable RGB LED Strip (1m 30 LEDs) | Part | 1 | $2.75 | AliExpress | [Product](https://www.aliexpress.com/item/1005007587121741.html) - 30 LEDs/m DC 5V |
-| 50:50 Optical Beam Splitter Glass (100x100x1.1mm) | Part | 1 | $25.01 | AliExpress | [Product](https://www.aliexpress.com/item/1005012446801969.html) - 45° visible-light |
-| Custom 2-Layer PCB Fabrication (5pcs) | Part | 1 | $5.30 | JLCPCB | [JLCPCB](https://jlcpcb.com) - 98x66mm Black FR-4 ($2.00 + $3.30 ship) |
-| 3D-Printed Enclosure (4 Matte-Black PLA Parts) | Part | 1 | $0.00 | Printing Legion | Requesting via Hack Club Printing Legion |
+| Xbox 360 Kinect Sensor (Model 1414) | Part | 1 | $0.00 | Owned | Already own (~$20-30 USD used) |
+| Xbox 360 Kinect USB AC Power Adapter (AU Plug) | Part | 1 | $8.18 | AliExpress | [Product](https://aliexpress.com) - AU Plug 12V 1.08A (free Choice shipping) |
+| 4.0-inch IPS HDMI Display + Driver Board | Part | 1 | $30.46 | AliExpress | [Product](https://aliexpress.com) - LCD Drive Board ($22.80 + $7.66 shipping) |
+| Seeed Studio XIAO RP2040 | Part | 1 | $10.63 | AliExpress | [Product](https://aliexpress.com) - 1pc ($4.47 + $6.16 shipping) |
+| Transparent XDA Keycaps (10pcs 1U) | Part | 1 | $2.72 | AliExpress | [Product](https://aliexpress.com) - 10pcs Blue Choice (free Choice shipping) |
+| Gateron Linear Black Pro 3.0 Switches (10pcs) | Part | 1 | $5.56 | AliExpress | [Product](https://aliexpress.com) - Black Pro 3.0 10pcs Choice (free Choice shipping) |
+| EC11 Rotary Encoder 15mm Plum Shaft (5pcs) | Part | 1 | $4.51 | AliExpress | [Product](https://aliexpress.com) - 15mm Plum Handle Choice (free Choice shipping) |
+| Plum Shaft Rotary Knob Caps | Part | 1 | $2.11 | AliExpress | [Product](https://aliexpress.com) - Black Plum Cap Choice (free Choice shipping) |
+| 1N4148 Switching Diodes (100pcs) | Part | 1 | $1.67 | AliExpress | [Product](https://aliexpress.com) - 100pcs 1N4148 Choice (free Choice shipping) |
+| WS2812B Addressable RGB LED Strip (1m 30 LEDs) | Part | 1 | $2.75 | AliExpress | [Product](https://aliexpress.com) - 1m 30 LEDs/m DC 5V Choice (free Choice shipping) |
+| 50:50 Optical Beam Splitter Glass (100x100x1.1mm) | Part | 1 | $25.01 | AliExpress | [Product](https://aliexpress.com) - 100x100x1.1mm 45-deg (free shipping) |
+| Custom 2-Layer PCB Fabrication (5pcs) | Part | 1 | $5.30 | JLCPCB | [JLCPCB](https://jlcpcb.com) - 98x66mm FR-4 Black qty 5 ($2.00 + $3.30 shipping) |
+| 3D-Printed Enclosure (4 Matte-Black PLA Parts) | Part | 1 | $14.40 | Printing Legion | [Printing Legion](https://hackclub.com) - Requesting via Printing Legion |
 | Australian GST (10%) | Tax | 1 | $9.89 | AliExpress / JLCPCB | 10% AU GST on $98.90 USD |
-| **Total including shipping** | | | **$108.79** | |  |
+| **Total including shipping** | | | **$123.19** | | |

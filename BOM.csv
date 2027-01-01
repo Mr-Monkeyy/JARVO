@@ -1,5 +1,5 @@
 Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
-Xbox 360 Kinect Sensor (Model 1414),Part,1,0.00,0.00,,Owned,Owned,Already own (~$20-30 USD used)
+Xbox 360 Kinect Sensor (Model 1414),Part,1,0.00,0.00,,Owned,Already own,Already own (~$20-30 USD used)
 Xbox 360 Kinect USB AC Power Adapter (AU Plug),Part,1,8.18,8.18,https://www.aliexpress.com/item/1005006170291240.html,AliExpress,Grant,AU Plug 12V 1.08A (free Choice shipping)
 4.0-inch IPS HDMI Display + Driver Board,Part,1,30.46,30.46,https://www.aliexpress.com/item/1005007524506331.html,AliExpress,Grant,LCD Drive Board ($22.80 + $7.66 shipping)
 Seeed Studio XIAO RP2040,Part,1,10.63,10.63,https://www.aliexpress.com/item/1005008233414789.html,AliExpress,Grant,1pc ($4.47 + $6.16 shipping)
@@ -11,6 +11,6 @@ Plum Shaft Rotary Knob Caps,Part,1,2.11,2.11,https://www.aliexpress.com/item/100
 WS2812B Addressable RGB LED Strip (1m 30 LEDs),Part,1,2.75,2.75,https://www.aliexpress.com/item/1005007587121741.html,AliExpress,Grant,1m 30 LEDs/m DC 5V Choice (free Choice shipping)
 50:50 Optical Beam Splitter Glass (100x100x1.1mm),Part,1,25.01,25.01,https://www.aliexpress.com/item/1005012446801969.html,AliExpress,Grant,100x100x1.1mm 45-deg (free shipping)
 Custom 2-Layer PCB Fabrication (5pcs),Part,1,5.30,5.30,https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=98&stencilLength=66&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010,JLCPCB,Grant,98x66mm FR-4 Black qty 5 ($2.00 + $3.30 shipping)
-3D-Printed Enclosure (4 Matte-Black PLA Parts),Part,1,0.00,0.00,https://printlegion.hackclub.com/docs/requesters,Printing Legion,Owned,Requesting via Printing Legion
-Australian GST (10%),Tax,1,9.89,9.89,,AliExpress / JLCPCB,Grant,10% AU GST on $98.90 USD
-Total including shipping,,,,108.79,,,,Grant total incl. shipping & GST
+3D-Printed Enclosure (4 Matte-Black PLA Parts),Part,1,14.40,14.40,https://printlegion.hackclub.com/docs/requesters,Printing Legion,Grant,Requesting via Printing Legion
+Australian GST (10%),Tax or fee,1,9.89,9.89,,AliExpress / JLCPCB,Grant,10% AU GST on $98.90 USD
+Total,,,,123.19,,,,
